@@ -3,6 +3,15 @@
 [<img src="https://img.shields.io/badge/Mildly-Interesting-brightgreen">](/tags/mildly-interesting)
 
 
+<!--
+## Societal Collapse
+
+Every society is built in circles. Close then extended family. Then friends.
+The local communities and wider and wider. It breaks down when it becomes
+us vs. them instead of us and them. The first sign is
+-->
+
+
 ## Interviewing
 
 Just read [Career Retrospective: Being Interviewed](https://thecodist.com/career-retrospective-being-interviewed/).
